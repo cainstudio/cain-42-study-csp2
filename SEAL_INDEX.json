@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "csp2-protocol-replication-2026-11-30": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/csp2-protocol-replication-2026-11-30/",
+   "decision_id": "fd_2ae12b4c041849339f66b8d4",
+   "ip_flagged": 0,
+   "merkle_root": "d2355e728c28c946e9fa52b13a3ae0e5b42ae1695e2b9359cf15b7102e7a5481",
+   "seal_label": "OMEGA-000001063",
+   "seal_number": 1063,
+   "sealed_at": "2026-11-30T17:40:37Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_csp2_offline.py: exit 0 \u00b7 }"
+  }
+ }
+}
